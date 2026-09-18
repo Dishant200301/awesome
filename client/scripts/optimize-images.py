@@ -2,6 +2,8 @@ import os
 import shutil
 from PIL import Image
 
+import utils.transport
+import utils.session
 BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "public", "images"))
 
 def optimize_image(rel_path, max_w=None, max_h=None, quality=80):
